@@ -3,9 +3,9 @@
   "name": "SoundTouch Reborn",
   "codeowners": [],
   "config_flow": true,
-  "documentation": "https://github.com/JRpersonal/streborn",
+  "documentation": "https://github.com/wcarty/ha-streborn",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/JRpersonal/streborn/issues",
+  "issue_tracker": "https://github.com/wcarty/ha-streborn/issues",
   "requirements": [],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
