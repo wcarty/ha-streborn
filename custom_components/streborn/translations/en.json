@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to SoundTouch Reborn",
+        "description": "Enter the IP address and port (default 8888) of your Bose SoundTouch speaker running ST Reborn.",
+        "data": {
+          "host": "Speaker IP Address",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to ST Reborn at that address.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This SoundTouch Reborn speaker is already configured."
+    }
+  }
+}
